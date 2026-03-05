@@ -1,20 +1,16 @@
-# Python Web Scraper
+# Python Web Scraper → CSV (Configurable)
 
-This project demonstrates a simple Python web scraper that collects data from websites and exports the results to a CSV file.
+A configurable web scraper using Requests + BeautifulSoup that extracts structured data and exports to CSV.
 
 ## Features
-- Scrapes structured data from websites
-- Cleans and formats results
-- Exports data into CSV
+- CSS-selector based extraction
+- Pagination support
+- Polite delay between requests
+- CSV export
 
-## Tools Used
-- Python
-- Requests
-- BeautifulSoup
-- CSV
-
-## Example Use Case
-Collecting business leads or product data from websites.
-
-## Output
-CSV file containing structured data.
+## Quick Start (Windows)
+```bash
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+python run_scraper.py --config configs/quotes_toscrape.yaml

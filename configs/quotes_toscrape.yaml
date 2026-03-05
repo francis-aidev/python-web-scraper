@@ -1,0 +1,25 @@
+name: quotes_toscrape
+base_url: "https://quotes.toscrape.com"
+start_path: "/page/1/"
+pagination:
+  next_page_selector: "li.next a"
+  next_page_attr: "href"
+item:
+  list_selector: ".quote"
+  fields:
+    text:
+      selector: ".text"
+      attr: "text"
+    author:
+      selector: ".author"
+      attr: "text"
+    tags:
+      selector: ".tags a.tag"
+      attr: "texts"
+request:
+  user_agent: "Mozilla/5.0 (compatible; UpworkScraper/1.0; +https://github.com/YOURUSERNAME)"
+  timeout_seconds: 20
+  delay_seconds: 1.0
+output:
+  csv_path: "output/quotes.csv"
+  max_pages: 10
